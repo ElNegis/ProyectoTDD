@@ -7,6 +7,8 @@ Punto de entrada principal para el juego de 3 en raya.
 from src.game import Game
 
 
+import utils.transport
+import utils.session
 def main():
     """Función principal del programa."""
     try:
